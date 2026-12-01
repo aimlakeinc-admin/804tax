@@ -1,0 +1,39 @@
+# 804 Tax & Accounting Inc.
+
+> Professional tax preparation, accounting, bookkeeping, and business advisory in Toronto, Scarborough, Mississauga, and the GTA.
+
+Canonical website: https://804tax.ca/
+Phone: +1 905-599-8804
+Email: info@804tax.com
+Primary office: 1468 Victoria Park Avenue, Suite 104, Toronto, Ontario M4A 2M2
+
+Estimates on this site are not professional tax advice. Confirm rates, thresholds, and dates on Canada.ca.
+
+## Services
+
+Personal tax, corporate T2, bookkeeping, payroll, GST/HST, incorporation, CRA audit assistance, business advisory.
+
+## Knowledge centre
+
+- /resources/how-to-file-personal-income-taxes-canada — How to file a Canadian T1
+- /resources/how-to-file-t2-corporate-income-tax — Annual T2 corporate income tax return
+- /resources/how-to-file-gst-hst-return — GST/HST return: tax collected, ITCs, net tax
+- /resources/how-to-file-t4-t4-summary — T4 slips and T4 Summary for employers
+- /resources/canadian-tax-deadlines-2027 — Deadlines for the 2026 tax year (filing in 2027)
+- /resources/documents-needed-file-taxes — Document checklist
+- /resources/tax-preparation-newcomers-canada — Newcomers and first-year residency
+- /resources/t1-vs-t2-tax-returns — Personal vs corporate returns
+- /resources/small-business-bookkeeping-checklist — Monthly bookkeeping
+- /resources/common-accounting-mistakes-small-business — Common bookkeeping errors
+- /resources/how-to-register-gst-hst — GST/HST registration and $30,000 small-supplier rule
+- /resources/federal-vs-ontario-incorporation — CBCA vs Ontario incorporation
+- /resources/tax-deductions-uber-drivers-ontario — Rideshare deductions and mandatory HST
+- /resources/tax-deductions-self-employed-canadians — T2125 deductions
+- /resources/what-to-do-cra-notice — Responding to CRA letters
+- /resources/common-tax-credits-ontario-residents — Federal and Ontario credits
+- /resources/payroll-for-small-business-ontario — 2026 CPP, CPP2, and EI
+- /resources/year-round-tax-planning-canada — Planning calendar and 2026 brackets
+
+## Tools
+
+Calculators live under /tools. They use 2026 federal/Ontario brackets (lowest federal rate 14%) and 2026 CPP/EI constants for illustration only.

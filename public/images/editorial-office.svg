@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-label="Office editorial">
+  <rect width="640" height="800" fill="#062C20"/>
+  <rect x="48" y="64" width="544" height="320" rx="16" fill="#006B3C" opacity="0.35"/>
+  <rect x="96" y="420" width="448" height="12" rx="6" fill="#EAF5EF" opacity="0.4"/>
+  <rect x="96" y="452" width="380" height="8" rx="4" fill="#EAF5EF" opacity="0.25"/>
+  <rect x="96" y="480" width="320" height="8" rx="4" fill="#EAF5EF" opacity="0.2"/>
+  <rect x="96" y="560" width="200" height="48" rx="8" fill="#E52329" opacity="0.85"/>
+</svg>

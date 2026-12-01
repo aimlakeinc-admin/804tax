@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Financial consultation illustration">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#062C20"/>
+      <stop offset="100%" stop-color="#006B3C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <rect x="80" y="120" width="280" height="360" rx="12" fill="#EAF5EF" opacity="0.12"/>
+  <rect x="420" y="80" width="300" height="200" rx="8" fill="#FAFBF9" opacity="0.9"/>
+  <rect x="450" y="110" width="180" height="8" rx="4" fill="#006B3C" opacity="0.5"/>
+  <rect x="450" y="135" width="220" height="6" rx="3" fill="#14221B" opacity="0.2"/>
+  <rect x="450" y="155" width="200" height="6" rx="3" fill="#14221B" opacity="0.15"/>
+  <circle cx="200" cy="300" r="72" fill="#EAF5EF" opacity="0.25"/>
+  <path d="M120 420 Q200 380 280 420" stroke="#EAF5EF" stroke-width="2" fill="none" opacity="0.4"/>
+</svg>
