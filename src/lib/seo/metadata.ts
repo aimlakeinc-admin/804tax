@@ -33,6 +33,7 @@ export function buildMetadata({
       card: "summary_large_image",
       title,
       description,
+      images: [{ url: defaultOgImage, width: 1200, height: 630, alt: business.brandName }],
     },
     robots: noIndex
       ? { index: false, follow: false }
